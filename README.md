@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Rustam Mukhamedov — Senior Frontend Engineer, game developer" width="100%">
+  <img src="assets/header.jpg" alt="Rustam Mukhamedov — Senior Frontend Engineer, game developer" width="100%">
 </p>
 
 <p align="center">
