@@ -1,78 +1,53 @@
-<h1 align="center">Hi, I'm Rustam Mukhamedov 👋</h1>
-<h3 align="center">Senior Frontend Engineer & OSS Creator</h3>
+<p align="center">
+  <img src="assets/header.svg" alt="Rustam Mukhamedov — Senior Frontend Engineer, game developer" width="100%">
+</p>
 
----
+I build web products with React and TypeScript — dashboards, platforms and, lately, a full online game.
+8+ years in frontend; I care about architecture, performance and design systems that stay readable as they grow.
 
-### 🔧 About Me
+## Now building: Signal
 
-- 🧠 8+ years building React apps, dashboards, and platforms for 10K+ users  
-- 🛆 Author of [react-time-tools](https://www.npmjs.com/package/react-time-tools) — time management hook library for React  
-- 🌍 Remote-friendly, open to EU/US relocation  
-- 💬 Ask me about: React, Effector, performance, design systems
+**[Signal](https://t.me/PlaySignalBot)** is a turn-based hero battler that runs as a Telegram Mini App, made at [Glowing Fragments](https://github.com/glowing-fragments).
 
----
+- **One TypeScript monorepo.** A deterministic battle engine shared by client and server, so every fight can be replayed and verified server-side.
+- **Server:** Node.js, Fastify, PostgreSQL. Async PvP arena, co-op dungeons, corporation wars, events.
+- **Client:** React, CSS Modules and a PixiJS effects layer tuned for phone WebViews.
+- **Live game:** 50+ heroes, 8 languages, Telegram Stars payments.
 
-### 🛠️ Tech Stack
+<p>
+  <a href="https://t.me/PlaySignalBot"><img src="https://img.shields.io/badge/Play_Signal-in_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Play Signal in Telegram"></a>
+</p>
 
-**Frameworks / Libraries**  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?logo=redux&logoColor=white)
-![Effector](https://img.shields.io/badge/-Effector-EF582A?logo=effector&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?logo=graphql&logoColor=white)
+## Open source
 
-**Styling / UI / Design**  
-![MUI](https://img.shields.io/badge/-MUI-007FFF?logo=mui&logoColor=white)
-![Styled Components](https://img.shields.io/badge/-styled--components-DB7093?logo=styled-components&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
+**[react-time-tools](https://www.npmjs.com/package/react-time-tools)** — time hooks for React: countdown, stopwatch, time-ago, scheduler, simulated time speed and more.
 
-**Tooling / Testing**  
-![Vite](https://img.shields.io/badge/-Vite-646CFF?logo=vite&logoColor=white)
-![Jest](https://img.shields.io/badge/-Jest-C21325?logo=jest&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-
----
-
-### 📦 Published Package
-
-[![npm](https://img.shields.io/npm/v/react-time-tools.svg?label=react-time-tools)](https://www.npmjs.com/package/react-time-tools)  
-> Time utility hooks for React: stopwatch, countdown, timeAgo, speed simulation, and more.
+[![npm version](https://img.shields.io/npm/v/react-time-tools.svg?label=react-time-tools)](https://www.npmjs.com/package/react-time-tools)
+[![npm downloads](https://img.shields.io/npm/dm/react-time-tools.svg)](https://www.npmjs.com/package/react-time-tools)
 
 ```bash
 npm install react-time-tools
 ```
 
----
+## Stack
 
-### 🛠 Currently
+| Area | Tools |
+|---|---|
+| Languages | TypeScript, JavaScript |
+| Frontend | React, Effector, Redux, GraphQL, PixiJS |
+| UI | CSS Modules, design tokens, MUI, styled-components, Figma |
+| Backend | Node.js, Fastify, PostgreSQL |
+| Tooling | Vite, Vitest, Jest, Playwright, Docker |
 
-- 📦 Maintaining [react-time-tools](https://www.npmjs.com/package/react-time-tools)
-- ✉️ Open to frontend-focused remote roles (React/TS, EU/US timezones)
+## Background
 
-### 🏢 Private Work
+Most of my earlier work lives in private corporate repositories (EPAM, Creatopy and others): architecture, performance work and mentoring on products with 10K+ users.
 
-> Most of my development activity happens in corporate and internal Git repositories (EPAM, Creatopy, etc.).  
-I focus on architectural design, performance optimization, and mentoring — even if not all of it is public.
+Open to remote frontend roles (React / TypeScript, EU and US time zones) and to relocation.
 
----
+## Contact
 
-### 📫 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/rustam-mukhamedov-739975174" target="_blank">
-    <img align="center" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/liveforblaze" target="_blank">
-    <img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
-<a href="mailto:liveforblaze@gmail.com" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
-</a>  
-<a href="https://t.me/liveforblaze" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white" />
-</a>
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rustam-mukhamedov-739975174)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/liveforblaze)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:liveforblaze@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/liveforblaze)
